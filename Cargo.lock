@@ -92,6 +92,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "cpufeatures"
+version = "0.3.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "8b2a41393f66f16b0823bb79094d54ac5fbd34ab292ddafb9a0456ac9f87d201"
+dependencies = [
+ "libc",
+]
+
+[[package]]
 name = "crypto-common"
 version = "0.2.0-rc.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -188,7 +197,7 @@ version = "0.2.0-pre.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "a7cdd4f0dc5807b9a2b25dd48a3f58e862606fe7bd47f41ecde36e97422d7e90"
 dependencies = [
- "cpufeatures",
+ "cpufeatures 0.2.17",
 ]
 
 [[package]]
@@ -276,7 +285,7 @@ version = "0.11.0-rc.0"
 dependencies = [
  "base16ct",
  "cfg-if",
- "cpufeatures",
+ "cpufeatures 0.3.0",
  "digest",
  "hex-literal",
 ]
@@ -298,7 +307,7 @@ version = "0.11.0-rc.0"
 dependencies = [
  "base16ct",
  "cfg-if",
- "cpufeatures",
+ "cpufeatures 0.3.0",
  "digest",
  "hex-literal",
 ]
